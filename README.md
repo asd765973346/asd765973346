@@ -32,6 +32,9 @@ Earlier in my research, I worked extensively on multilingual and low-resource la
 
 ## Accepted Papers
 
+- **The Curse of Helpfulness: An Inverse-Scaling Trend in Robustness to Distractor Instructions via DistractionIF**\
+  AAAI 2027, first author. A diagnostic benchmark and analysis of instruction-following robustness under distracting pseudo-instructions in reference text, with GRPO-based robustness recovery. [[arXiv]](https://arxiv.org/abs/2605.29491)
+
 - **Source-Grounded Semantic Reinforcement Learning for Low-Resource Target-Language Generation**  
   EMNLP 2026 Main, first author. A source-grounded semantic RL framework for reference-free low-resource target-language generation. [[arXiv]](https://arxiv.org/abs/2605.29502)
 
@@ -62,9 +65,6 @@ Earlier in my research, I worked extensively on multilingual and low-resource la
   EMNLP 2026 Findings, fourth author. A benchmark and collaborative agent framework for insight-driven analysis across structured and visual data sources. [[arXiv]](https://arxiv.org/abs/2601.21403)
 
 ## Preprints / Under Review
-
-- **The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF**  
-  A diagnostic benchmark and analysis of instruction-following robustness under distracting pseudo-instructions in reference text, with GRPO-based robustness recovery. [[arXiv]](https://arxiv.org/abs/2605.29491)
 
 - **Base-model Agent-Potential Monitoring: Probing ReAct-like Interaction Ability in Pretrain and Midtrain Models**  
   A framework for monitoring Agent-like interaction ability in base and midtraining models through few-shot reasoning, structured action generation, and real environment interaction.
