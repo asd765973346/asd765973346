@@ -2,13 +2,13 @@
 
 ## About
 
-I am a master's student in Electronic Information at Minzu University of China and an incoming PhD student at the Data-Centric AI (DCAI) group, Peking University. I am currently looking for research internship opportunities related to LLM post-training, RL for LLMs, and Agent capability construction.
+I am a master's student in Electronic Information at Minzu University of China. I am currently looking for research internship opportunities related to LLM post-training, RL for LLMs, and Agent capability construction.
 
 My research focuses on how large language models acquire, improve, and preserve capabilities through post-training. I am interested in reinforcement learning for LLMs, instruction-following robustness, semantic-reward optimization, data and benchmark construction, and Agent capability evaluation. My current focus includes base-model evaluation, Agent CPT, OPD/OPSD distillation, and agentic trajectory synthesis. My recent work studies post-training methods such as GRPO-based semantic reward learning, robustness recovery under distracting instructions, automatic benchmark generation for data-analysis agents, and systematic monitoring of Agent potential in pretraining and midtraining models.
 
 Earlier in my research, I worked extensively on multilingual and low-resource language modeling, including datasets, models, and benchmarks for minority languages in China. I now treat these settings as important testbeds for studying capability expansion, alignment preservation, and post-training reliability.
 
-我是中央民族大学电子信息专业硕士生，即将加入北京大学 Data-Centric AI (DCAI) 课题组攻读博士。目前希望寻找大模型后训练、RL4LLM 与 Agent 能力构建相关的科研实习机会。
+我是中央民族大学电子信息专业硕士生。目前希望寻找大模型后训练、RL4LLM 与 Agent 能力构建相关的科研实习机会。
 
 我的研究关注大语言模型如何通过后训练获得、提升并保持复杂能力，具体包括 RL for LLM、指令遵循鲁棒性、语义奖励优化、数据与 benchmark 构建，以及 Agent 能力评测。近期重点关注 base-model 评测、Agent CPT、OPD/OPSD 蒸馏和 agentic 轨迹数据合成；近期工作围绕 GRPO 语义奖励强化学习、噪声指令干扰下的鲁棒性恢复、数据分析 Agent benchmark 自动构建，以及 pretrain/midtrain 阶段模型 Agent 潜能监测展开。
 
